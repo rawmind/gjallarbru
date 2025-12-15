@@ -1,0 +1,32 @@
+{
+  "name": "gjallarbru",
+  "version": "1.0.1",
+  "description": "The bridge between models and views",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rawmind/gjallarbru.git"
+  },
+  "keywords": [
+    "model",
+    "view",
+    "express"
+  ],
+  "author": "Andrei Kovrov",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/rawmind/gjallarbru/issues"
+  },
+  "homepage": "https://github.com/rawmind/gjallarbru#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@stylistic/eslint-plugin": "^5.6.1",
+    "eslint": "^9.39.2",
+    "globals": "^16.5.0",
+    "typescript": "^5.9.3",
+    "zod": "^4.2.0"
+  },
+  "peerDependencies": {
+    "express": "^5.2.1"
+  }
+}
